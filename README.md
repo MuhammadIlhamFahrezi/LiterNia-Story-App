@@ -132,7 +132,7 @@ Untuk menjalankan proyek ini di lingkungan lokal Anda, ikuti langkah-langkah ber
 ### 1. Clone Repositori
 
 ```bash
-git clone https://[URL_GITHUB_ANDA]/nama-repositori.git
+git clone https://github.com/MuhammadIlhamFahrezi/LiterNia-Story-App.git
 cd nama-repositori
 ```
 
