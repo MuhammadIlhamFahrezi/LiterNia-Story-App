@@ -1,0 +1,65 @@
+{
+  "name": "LiterNia - Berbagi Cerita",
+  "short_name": "LiterNia",
+  "description": "Aplikasi web untuk berbagi cerita dan kisah inspiratif.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#016b61",
+  "icons": [
+    {
+      "src": "images/logo-liternia-192-any.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "images/logo-liternia-512-any.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "images/logo-liternia-192-maskable.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "images/logo-liternia-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Tambah Cerita Baru",
+      "short_name": "Baru",
+      "description": "Menulis dan membagikan cerita baru",
+      "url": "/#/add",
+      "icons": [{ "src": "images/shortcuts/pen-to-square-solid-full.png", "sizes": "640x640" }]
+    },
+    {
+      "name": "Lihat Semua Cerita",
+      "short_name": "Stories",
+      "description": "Membaca cerita dari pengguna lain",
+      "url": "/#/stories",
+      "icons": [{ "src": "images/shortcuts/book-open-solid-full.png", "sizes": "640x640" }]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "images/screenshots/homepage-mobile-view.png",
+      "type": "image/png",
+      "sizes": "625x1136",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "images/screenshots/homepage-desktop-view.png",
+      "type": "image/png",
+      "sizes": "1920x1377",
+      "form_factor": "wide"
+    }
+  ]
+}
